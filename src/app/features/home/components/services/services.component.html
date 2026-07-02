@@ -1,0 +1,10 @@
+<section id="services" class="section">
+  <p class="eyebrow">What we offer</p>
+  <h2>Balloon styling for every occasion</h2>
+  <div class="service-grid">
+    <article *ngFor="let service of services">
+      <h3>{{ service.title }}</h3>
+      <p>{{ service.description }}</p>
+    </article>
+  </div>
+</section>

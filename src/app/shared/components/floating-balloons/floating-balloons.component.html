@@ -1,0 +1,10 @@
+<section *ngIf="showWelcomeBalloons" class="balloon-overlay" @balloonFloat aria-hidden="true">
+  <div
+    *ngFor="let balloon of balloons"
+    class="floating-balloon"
+    [style.left]="balloon.left"
+    [style.background]="balloon.color"
+  >
+    <span></span>
+  </div>
+</section>

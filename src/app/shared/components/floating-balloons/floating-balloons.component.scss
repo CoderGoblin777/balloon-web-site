@@ -1,0 +1,39 @@
+.balloon-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.floating-balloon {
+  position: absolute;
+  bottom: -5.5rem;
+  width: clamp(56px, 12vw, 120px);
+  height: clamp(74px, 16vw, 155px);
+  border-radius: 55% 55% 50% 50%;
+  opacity: 0;
+  transform: translateY(-108vh) scale(1.04) rotate(4deg);
+  box-shadow: inset -12px -18px 24px rgba(0, 0, 0, 0.14);
+  will-change: transform, opacity;
+}
+
+.floating-balloon::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 100%;
+  width: 2px;
+  height: 90px;
+  background: rgba(61, 43, 72, 0.25);
+}
+
+.floating-balloon span {
+  position: absolute;
+  left: 24%;
+  top: 18%;
+  width: 22%;
+  height: 18%;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.45);
+}

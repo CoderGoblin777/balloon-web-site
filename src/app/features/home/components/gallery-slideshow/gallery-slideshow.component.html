@@ -1,0 +1,31 @@
+<section id="gallery" class="section gallery-section" [class.mobile-gallery]="isMobile$ | async">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">Gallery</p>
+      <h2>Recent event designs</h2>
+    </div>
+    <div class="slide-controls">
+      <button type="button" (click)="previousSlide()" aria-label="Previous slide">‹</button>
+      <button type="button" (click)="nextSlide()" aria-label="Next slide">›</button>
+    </div>
+  </div>
+
+  <div class="slideshow" *ngIf="slides.length">
+    <img [src]="slides[currentSlide].image" [alt]="slides[currentSlide].title" />
+    <div class="slide-caption">
+      <p class="slide-count">{{ currentSlide + 1 }} / {{ slides.length }}</p>
+      <h3>{{ slides[currentSlide].title }}</h3>
+      <p>{{ slides[currentSlide].subtitle }}</p>
+    </div>
+  </div>
+
+  <div class="dots" aria-label="Slideshow navigation">
+    <button
+      *ngFor="let slide of slides; let i = index"
+      type="button"
+      [class.active]="i === currentSlide"
+      (click)="goToSlide(i)"
+      [attr.aria-label]="'Go to slide ' + (i + 1)"
+    ></button>
+  </div>
+</section>

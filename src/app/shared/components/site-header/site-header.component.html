@@ -1,0 +1,24 @@
+<header class="nav">
+  <a class="brand" href="#top" aria-label="Bloom and Balloon Co home" (click)="closeMenu()">
+    <span class="brand-mark">I</span>
+    <span>Inflated Inspirations</span>
+  </a>
+
+  <button
+    class="menu-toggle"
+    type="button"
+    aria-label="Toggle navigation menu"
+    [attr.aria-expanded]="isMenuOpen"
+    (click)="toggleMenu()"
+  >
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <nav [class.open]="isMenuOpen" aria-label="Main navigation">
+    <a href="#services" (click)="closeMenu()">Services</a>
+    <a href="#gallery" (click)="closeMenu()">Gallery</a>
+    <a href="#contact" class="nav-cta" (click)="closeMenu()">Book Now</a>
+  </nav>
+</header>
