@@ -11,12 +11,27 @@
   </div>
 
   <div class="slideshow" *ngIf="slides.length">
-    <img [src]="slides[currentSlide].image" [alt]="slides[currentSlide].title" />
+    <div class="slide-media">
+      <img [src]="slides[currentSlide].image" [alt]="slides[currentSlide].title" />
+    </div>
     <div class="slide-caption">
       <p class="slide-count">{{ currentSlide + 1 }} / {{ slides.length }}</p>
       <h3>{{ slides[currentSlide].title }}</h3>
       <p>{{ slides[currentSlide].subtitle }}</p>
     </div>
+  </div>
+
+  <div class="gallery-grid" aria-label="Full event gallery">
+    <button
+      *ngFor="let slide of slides; let i = index"
+      type="button"
+      class="gallery-tile"
+      [class.active]="i === currentSlide"
+      (click)="goToSlide(i)"
+    >
+      <img [src]="slide.image" [alt]="slide.title" loading="lazy" />
+      <span>{{ i + 1 }}</span>
+    </button>
   </div>
 
   <div class="dots" aria-label="Slideshow navigation">

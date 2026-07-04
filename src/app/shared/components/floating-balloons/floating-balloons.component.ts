@@ -43,12 +43,12 @@ export class FloatingBalloonsComponent implements OnInit {
   showWelcomeBalloons = true;
 
   readonly balloons: Balloon[] = [
-    { color: '#ff5c8a', left: '8%' },
-    { color: '#ffcf33', left: '22%' },
-    { color: '#7c5cff', left: '40%' },
-    { color: '#27d3a2', left: '58%' },
-    { color: '#4da3ff', left: '73%' },
-    { color: '#ff8b3d', left: '88%' }
+    { color: '#b9e6ff', left: '8%' },
+    { color: '#ffad8d', left: '22%' },
+    { color: '#8fd4ff', left: '40%' },
+    { color: '#ffc8b4', left: '58%' },
+    { color: '#37a9e8', left: '73%' },
+    { color: '#dff5ff', left: '88%' }
   ];
 
   ngOnInit(): void {

@@ -9,7 +9,7 @@
 
 .eyebrow {
   margin: 0 0 0.75rem;
-  color: #d93b86;
+  color: #1f91d0;
   font-size: 0.78rem;
   font-weight: 900;
   letter-spacing: 0.14em;
@@ -31,7 +31,7 @@ h1 {
 
 .hero-copy p:not(.eyebrow) {
   max-width: 660px;
-  color: #6b5b75;
+  color: #5f7282;
   font-size: clamp(1rem, 2vw, 1.16rem);
   line-height: 1.75;
 }
@@ -57,14 +57,14 @@ h1 {
 
 .primary-btn {
   color: white;
-  background: linear-gradient(135deg, #d93b86, #7c5cff);
-  box-shadow: 0 18px 38px rgba(124, 92, 255, 0.24);
+  background: linear-gradient(135deg, #1f91d0, #ff7d61);
+  box-shadow: 0 18px 38px rgba(31, 145, 208, 0.24);
 }
 
 .secondary-btn {
-  color: #7c5cff;
+  color: #1f91d0;
   background: white;
-  border: 1px solid rgba(124, 92, 255, 0.22);
+  border: 1px solid rgba(55, 169, 232, 0.24);
 }
 
 .trust-row {
@@ -77,11 +77,11 @@ h1 {
 .trust-row span {
   padding: 0.7rem 0.9rem;
   border-radius: 999px;
-  color: #5f4a6d;
+  color: #526b7c;
   font-size: 0.88rem;
   font-weight: 800;
   background: rgba(255, 255, 255, 0.72);
-  border: 1px solid rgba(124, 92, 255, 0.12);
+  border: 1px solid rgba(55, 169, 232, 0.16);
 }
 
 .hero-card {
@@ -90,12 +90,12 @@ h1 {
   place-items: center;
   min-height: clamp(340px, 48vw, 500px);
   overflow: hidden;
-  border: 1px solid rgba(124, 92, 255, 0.16);
+  border: 1px solid rgba(55, 169, 232, 0.18);
   border-radius: clamp(1.5rem, 4vw, 2.5rem);
   background:
     radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.86), transparent 18rem),
-    linear-gradient(145deg, rgba(255, 255, 255, 0.74), rgba(243, 240, 255, 0.82));
-  box-shadow: 0 24px 70px rgba(74, 45, 96, 0.12);
+    linear-gradient(145deg, rgba(255, 255, 255, 0.76), rgba(230, 247, 255, 0.86));
+  box-shadow: 0 24px 70px rgba(23, 50, 74, 0.12);
 }
 
 .shine {
@@ -122,25 +122,25 @@ h1 {
   top: 100%;
   width: 2px;
   height: 90px;
-  background: rgba(61, 43, 72, 0.25);
+  background: rgba(23, 50, 74, 0.25);
 }
 
 .hero-balloon.one {
   left: 13%;
   top: 22%;
-  background: #ff5c8a;
+  background: #8fd4ff;
 }
 
 .hero-balloon.two {
   right: 13%;
   top: 14%;
-  background: #ffcf33;
+  background: #ffad8d;
   animation-delay: 0.5s;
 }
 
 .hero-balloon.three {
   top: 38%;
-  background: #7c5cff;
+  background: #37a9e8;
   animation-delay: 0.9s;
 }
 
@@ -148,10 +148,10 @@ h1 {
   position: absolute;
   padding: 0.85rem 1rem;
   border-radius: 1.1rem;
-  color: #24142f;
+  color: #17324a;
   font-weight: 900;
   background: rgba(255, 255, 255, 0.8);
-  box-shadow: 0 16px 38px rgba(74, 45, 96, 0.12);
+  box-shadow: 0 16px 38px rgba(23, 50, 74, 0.12);
 }
 
 .mini-card.top {
